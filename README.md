@@ -1,1 +1,1 @@
-# AI_lab
+# AI-LAB-5th-sem
